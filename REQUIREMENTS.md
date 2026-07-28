@@ -7,6 +7,9 @@
 ## Funkcjonalności (FR)
 
 - [FR-001] Użytkownik może prowadzić rozmowę tekstową (czat) z asystentem AI
+- [FR-001.1] Czat obsługuje emoji oraz specjalne znaki bez błędów renderowania
+- [FR-001.2] Wiadomości są wyświetlane w chronologicznym porządku (od najstarszej do najnowszej)
+- [FR-001.3] Ekran czatu automatycznie scrolluje do ostatniej wiadomości po jej nadejściu
 - [FR-002] Asystent utrzymuje pozytywne nastawienie bez preferencji politycznych czy religijnych
 - [FR-003] Asystent promuje stoicki spokój i stoickie podejście do życia
 - [FR-004] Asystent pociesza i wspomaga użytkownika przyjaznym towarzyszeniem
@@ -67,14 +70,18 @@
 - 2025-01-XX: Rozszerzone wymagania FR-014 do FR-043 — rozmowa głosowa, multi-LLM, onboarding, ustawienia, GDPR, eksport/usunięcie danych
 - 2025-01-XX: Dodano wymagania prawne LR-001 do LR-008 — RODO, AI Act, anonimizacja danych
 - 2025-01-XX: Potwierdzenie i skonsolidowanie wymagań — brak nowych funkcjonalności, dokument zaktualizowany w formacie tabelarycznym dla przejrzystości
+- 2025-01-XX: Dodano FR-001.1, FR-001.2, FR-001.3 — szczegółowe wymagania dla funkcjonalności czatu (obsługa emoji, chronologia, auto-scroll)
 
 ---
 
-**Status:** ✅ REQUIREMENTS.md zaktualizowany i skonsolidowany. 
+**Status:** ✅ REQUIREMENTS.md zaktualizowany
 
-**Ocena nowego zadania:** Przekonwertowanie do formatu tabelarycznego — **0 nowych wymagań**. Wszystkie FR-001 do FR-043 i LR-001 do LR-008 były już w oryginalnym dokumencie i pozostają bez zmian. Aktualizacja dotyczy wyłącznie prezentacji (markdown table → lista punktowa), nie zmian merytorycznych.
+**Ocena nowego zadania:** Rozszerzenie wymagania FR-001 — **3 nowe podwymagania**:
+- [FR-001.1] Obsługa emoji i znaków specjalnych
+- [FR-001.2] Chronologiczny porządek wiadomości
+- [FR-001.3] Auto-scroll do ostatniej wiadomości
 
-**Specyfikacja aplikacji pozostaje kompletna i bez modyfikacji:**
-- ✅ 43 wymagania funkcjonalne (FR)
+**Nowa specyfikacja:**
+- ✅ 43 wymagania główne (FR) + 3 podwymagania (FR-001.x)
 - ✅ 8 wymagań prawnych (LR)
-- ✅ Pełna infrastruktura (Firestore, FCM, LLM, Firebase Auth, RODO, AI Act)
+- ✅ Funkcjonalność czatu rozszerzona o szczegóły UX/UI
